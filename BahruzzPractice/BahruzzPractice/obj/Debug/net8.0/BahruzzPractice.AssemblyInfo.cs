@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BahruzzPractice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1a544fa23c366d7beaecffd1b8ecd8813eedfee")]
 [assembly: System.Reflection.AssemblyProductAttribute("BahruzzPractice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BahruzzPractice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

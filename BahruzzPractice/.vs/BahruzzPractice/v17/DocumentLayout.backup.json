@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|c:\\users\\vivex\\desktop\\bahruzpractice\\bahruzzpractice\\bahruzzpractice\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|solutionrelative:bahruzzpractice\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|c:\\users\\vivex\\desktop\\bahruzpractice\\bahruzzpractice\\bahruzzpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|solutionrelative:bahruzzpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|c:\\users\\vivex\\desktop\\bahruzpractice\\bahruzzpractice\\bahruzzpractice\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|solutionrelative:bahruzzpractice\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -21,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|c:\\users\\vivex\\desktop\\bahruzpractice\\bahruzzpractice\\bahruzzpractice\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|solutionrelative:bahruzzpractice\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|c:\\users\\vivex\\desktop\\bahruzpractice\\bahruzzpractice\\bahruzzpractice\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|solutionrelative:bahruzzpractice\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|c:\\users\\vivex\\desktop\\bahruzpractice\\bahruzzpractice\\bahruzzpractice\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -71,10 +75,6 @@
       "RelativeMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|solutionrelative:bahruzzpractice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|c:\\users\\vivex\\desktop\\bahruzpractice\\bahruzzpractice\\bahruzzpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|solutionrelative:bahruzzpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|c:\\users\\vivex\\desktop\\bahruzpractice\\bahruzzpractice\\bahruzzpractice\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5D59A4F7-3871-4799-9C19-8DA3D826CA93}|BahruzzPractice\\BahruzzPractice.csproj|solutionrelative:bahruzzpractice\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -94,21 +94,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 8,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Views\\Blog\\Index.cshtml",
-              "RelativeDocumentMoniker": "BahruzzPractice\\Views\\Blog\\Index.cshtml",
-              "ToolTip": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Views\\Blog\\Index.cshtml*",
-              "RelativeToolTip": "BahruzzPractice\\Views\\Blog\\Index.cshtml*",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-23T07:39:16.006Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -123,7 +110,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Views\\Blog\\Index.cshtml",
+              "RelativeDocumentMoniker": "BahruzzPractice\\Views\\Blog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Views\\Blog\\Index.cshtml",
+              "RelativeToolTip": "BahruzzPractice\\Views\\Blog\\Index.cshtml",
+              "ViewState": "AgIAABQAAACAAAAAAIAZwAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T07:39:16.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "BahruzzPractice\\Views\\Home\\Index.cshtml",
@@ -131,12 +130,11 @@
               "RelativeToolTip": "BahruzzPractice\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-22T18:45:04.512Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-22T18:45:04.512Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "HomeVm.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\ViewModels\\HomeVm.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\ViewModels\\HomeVm.cs",
@@ -144,12 +142,11 @@
               "RelativeToolTip": "BahruzzPractice\\ViewModels\\HomeVm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T18:29:07.019Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-22T18:29:07.019Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "BahruzzPractice\\Views\\_ViewImports.cshtml",
@@ -157,12 +154,11 @@
               "RelativeToolTip": "BahruzzPractice\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-23T07:45:39.46Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-23T07:45:39.46Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Blog.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Models\\Blog.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\Models\\Blog.cs",
@@ -170,25 +166,24 @@
               "RelativeToolTip": "BahruzzPractice\\Models\\Blog.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-23T09:02:31.294Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-23T09:02:31.294Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "BlogController.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Controllers\\BlogController.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\Controllers\\BlogController.cs",
               "ToolTip": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Controllers\\BlogController.cs",
               "RelativeToolTip": "BahruzzPractice\\Controllers\\BlogController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-23T07:37:04.961Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "BlogUIVM.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\ViewModels\\Blogs\\BlogUIVM.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\ViewModels\\Blogs\\BlogUIVM.cs",
@@ -196,12 +191,11 @@
               "RelativeToolTip": "BahruzzPractice\\ViewModels\\Blogs\\BlogUIVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-23T08:12:21.836Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-23T08:12:21.836Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "BahruzzPractice\\Views\\_ViewStart.cshtml",
@@ -209,12 +203,23 @@
               "RelativeToolTip": "BahruzzPractice\\Views\\_ViewStart.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-23T09:41:58.892Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-23T09:41:58.892Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Program.cs",
+              "RelativeDocumentMoniker": "BahruzzPractice\\Program.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Program.cs",
+              "RelativeToolTip": "BahruzzPractice\\Program.cs",
+              "ViewState": "AgIAABYAAABA//////8gwCUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T18:43:32.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "IBlogService.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Services\\Interfaces\\IBlogService.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\Services\\Interfaces\\IBlogService.cs",
@@ -222,12 +227,11 @@
               "RelativeToolTip": "BahruzzPractice\\Services\\Interfaces\\IBlogService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T18:40:09.931Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-22T18:40:09.931Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "SliderService.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Services\\SliderService.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\Services\\SliderService.cs",
@@ -235,12 +239,11 @@
               "RelativeToolTip": "BahruzzPractice\\Services\\SliderService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-23T09:25:38.75Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-23T09:25:38.75Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\Controllers\\HomeController.cs",
@@ -248,12 +251,11 @@
               "RelativeToolTip": "BahruzzPractice\\Controllers\\HomeController.cs",
               "ViewState": "AgIAABwAAAAAAAAAAAAuwDEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T18:28:47.321Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-22T18:28:47.321Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "BlogImage.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Models\\BlogImage.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\Models\\BlogImage.cs",
@@ -261,12 +263,11 @@
               "RelativeToolTip": "BahruzzPractice\\Models\\BlogImage.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-23T08:53:45.873Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-23T08:53:45.873Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "BlogService.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Services\\BlogService.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\Services\\BlogService.cs",
@@ -274,12 +275,11 @@
               "RelativeToolTip": "BahruzzPractice\\Services\\BlogService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T18:31:58.76Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-22T18:31:58.76Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "SliderInfoService.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Services\\SliderInfoService.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\Services\\SliderInfoService.cs",
@@ -291,7 +291,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "BahruzzPractice\\Data\\AppDbContext.cs",
@@ -304,18 +304,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 17,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Program.cs",
-              "RelativeDocumentMoniker": "BahruzzPractice\\Program.cs",
-              "ToolTip": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\Program.cs",
-              "RelativeToolTip": "BahruzzPractice\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T18:43:32.023Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\appsettings.json",
               "RelativeDocumentMoniker": "BahruzzPractice\\appsettings.json",
@@ -327,7 +315,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\BahruzPractice\\BahruzzPractice\\BahruzzPractice\\appsettings.Development.json",
               "RelativeDocumentMoniker": "BahruzzPractice\\appsettings.Development.json",

@@ -1,4 +1,5 @@
 ﻿using BahruzzPractice.Services.Interfaces;
+using BahruzzPractice.ViewModels.Blogs;
 using Microsoft.AspNetCore.Mvc;
 
 namespace BahruzzPractice.Controllers
@@ -10,9 +11,15 @@ namespace BahruzzPractice.Controllers
         {
             _blogService = blogService;
         }
-        public async Task <IActionResult> Index()
+        public async Task<IActionResult> Index()
         {
-            return View();
+            var blogs = await _blogService.GetAllAsync();
+
+            BlogUIVM uIVM = new BlogUIVM()
+            {
+                Blogs = blogs
+            };
+            return View(uIVM);
         }
     }
 }

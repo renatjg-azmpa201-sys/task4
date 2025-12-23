@@ -144,3 +144,4 @@ C:\Users\vivex\Desktop\BahruzPractice\BahruzzPractice\BahruzzPractice\obj\Debug\
 C:\Users\vivex\Desktop\BahruzPractice\BahruzzPractice\BahruzzPractice\obj\Debug\net8.0\BahruzzPractice.pdb
 C:\Users\vivex\Desktop\BahruzPractice\BahruzzPractice\BahruzzPractice\obj\Debug\net8.0\BahruzzPractice.genruntimeconfig.cache
 C:\Users\vivex\Desktop\BahruzPractice\BahruzzPractice\BahruzzPractice\obj\Debug\net8.0\ref\BahruzzPractice.dll
+C:\Users\vivex\Desktop\BahruzPractice\BahruzzPractice\BahruzzPractice\obj\Debug\net8.0\BahruzzPractice.sourcelink.json
